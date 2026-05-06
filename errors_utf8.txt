@@ -1,0 +1,131 @@
+﻿
+  error - Target of URI doesn't exist: '../providers/auth_provider.dart' - 
+zerobite\lib\screens\settings_screen.dart:3:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../theme/app_theme.dart' - zerobite\lib\screens\settings_screen.dart:4:8 - 
+uri_does_not_exist
+  error - Target of URI doesn't exist: 'sign_in_screen.dart' - zerobite\lib\screens\settings_screen.dart:5:8 - 
+uri_does_not_exist
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:15:24 - undefined_identifier
+  error - The name 'AuthProvider' isn't a type, so it can't be used as a type argument - 
+zerobite\lib\screens\settings_screen.dart:20:22 - non_type_as_type_argument
+  error - The property 'currentUser' can't be unconditionally accessed because the receiver can be 'null' - 
+zerobite\lib\screens\settings_screen.dart:22:37 - unchecked_use_of_nullable_value
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:29:43 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:29:43 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:63:40 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:63:40 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:109:40 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:109:40 - undefined_identifier
+  error - The method 'updatePreferences' can't be unconditionally invoked because the receiver can be 'null' - 
+zerobite\lib\screens\settings_screen.dart:123:44 - unchecked_use_of_nullable_value
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:140:40 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:140:40 - undefined_identifier
+  error - The method 'updatePreferences' can't be unconditionally invoked because the receiver can be 'null' - 
+zerobite\lib\screens\settings_screen.dart:154:44 - unchecked_use_of_nullable_value
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:171:40 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:171:40 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:215:40 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:215:40 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:251:40 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:251:40 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:255:40 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:255:40 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:267:15 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:267:15 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:268:17 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:268:17 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:274:18 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:287:45 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:288:20 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:303:37 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:303:37 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:307:43 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:307:43 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:309:22 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:310:51 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:312:38 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:314:33 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:314:33 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:325:40 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:325:40 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:330:58 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:338:31 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:354:39 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:354:39 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:356:18 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:357:47 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:359:34 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:368:56 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:368:56 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:376:15 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:377:14 - undefined_identifier
+  error - Undefined class 'AuthProvider' - zerobite\lib\screens\settings_screen.dart:381:52 - undefined_class
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:399:38 - undefined_identifier
+  error - The name 'SignInScreen' isn't a class - zerobite\lib\screens\settings_screen.dart:411:57 - 
+creation_with_non_type
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:417:47 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:417:47 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:420:35 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:420:35 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:423:41 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:423:41 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:478:36 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:478:36 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:487:36 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:487:36 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:519:29 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:519:53 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:525:31 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:530:51 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:530:51 - undefined_identifier
+  error - The name 'AuthProvider' isn't a type, so it can't be used as a type argument - 
+zerobite\lib\screens\settings_screen.dart:535:49 - non_type_as_type_argument
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:542:38 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:567:36 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:567:36 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:573:36 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:573:36 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:595:38 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:595:38 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:636:39 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:640:52 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:640:52 - undefined_identifier
+  error - The name 'AuthProvider' isn't a type, so it can't be used as a type argument - 
+zerobite\lib\screens\settings_screen.dart:643:51 - non_type_as_type_argument
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:682:36 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:682:36 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:700:39 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:700:39 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:704:34 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:704:34 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:715:26 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:720:36 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:720:36 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:725:36 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:725:36 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:750:36 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:750:36 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:768:39 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:768:39 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:772:34 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:772:34 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:783:26 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:788:36 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:788:36 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:793:36 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:793:36 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:820:36 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:820:36 - undefined_identifier
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:840:24 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:849:35 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:849:35 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:858:30 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:858:30 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:861:39 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:861:39 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:863:30 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:863:30 - undefined_identifier
+  error - Invalid constant value - zerobite\lib\screens\settings_screen.dart:866:39 - invalid_constant
+  error - Undefined name 'AppTheme' - zerobite\lib\screens\settings_screen.dart:866:39 - undefined_identifier
+
+
